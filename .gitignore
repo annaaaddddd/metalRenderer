@@ -1,5 +1,14 @@
-## User settings
-xcuserdata
+# Build output
+build/
+out/
 
-#MacOS
+# Benchmark runs (curated results go in docs/perf/ instead)
+bench-results/
+
+# IDE / OS
+xcuserdata/
+.vscode/
+.idea/
 **/.DS_Store
+compile_commands.json
+.cache/
